@@ -1,0 +1,78 @@
+[
+	{
+        "GroupName": "BigBubble",
+        "UniqueName": "PushWind",
+        "EffectName": [
+            "BigBubblePushWind"
+        ],
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 2.5,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T",
+            "R"
+        ],
+        "Follow": [
+            "T",
+            "R"
+        ]
+    },
+	{
+        "GroupName": "BigBubble",
+        "UniqueName": "Break",
+        "EffectName": [
+            "BigBubbleBreak"
+        ],
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 1.0,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T",
+            "R",
+            "S"
+        ]
+    },
+    {
+        "GroupName": "BigBubble",
+        "UniqueName": "Hit",
+        "EffectName": [
+            "MarioGCaptureLightBreak"
+        ],
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 1.0,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T"
+        ],
+        "Follow": [
+            "T",
+            "R"
+        ]
+    },
+	{
+        "GroupName": "BigBubble",
+        "UniqueName": "Merge",
+        "EffectName": [
+            "BigBubbleMerge"
+        ],
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 1.0,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D"
+    }
+]

@@ -1,0 +1,74 @@
+{
+  "Name": "BigBubble in SMG2",
+  "Author": "Riminy",
+  "Description": "SMG1 Ride",
+  "InstallDependencies": ["Syati_ObjectFactories", "Syati_Init"],
+  "SupportedGames": [
+    "SB4"
+  ],
+  "BuildTasks": [{
+    "Task": "Copy",
+    "From": "disc/",
+    "To": "../../Output/disc/"
+  }],
+  "ModuleData" : [
+    {
+      "NameObjFactory" : [
+        {
+          "Name" : "BigBubble",
+          "Function" : "createExtActor<BigBubble>",
+          "Include" : "Ride/BigBubble.h"
+        },
+		{
+          "Name" : "BigBubbleGenerator",
+          "Function" : "MR::createBigBubbleGenerator",
+          "Include" : "MapObj/BigBubbleGenerator.h"
+        },
+		{
+          "Name" : "BigObstructBubbleGenerator",
+          "Function" : "MR::createBigObstructBubbleGenerator",
+          "Include" : "MapObj/BigBubbleGenerator.h"
+        },
+		{
+          "Name" : "BigBubbleMoveLimitterCylinder",
+          "Function" : "MR::createBigBubbleMoveLimitterCylinder",
+          "Include" : "MapObj/BigBubbleMoveLimitter.h"
+        },
+		{
+          "Name" : "BigBubbleMoveLimitterPlane",
+          "Function" : "MR::createBigBubbleMoveLimitterPlane",
+          "Include" : "MapObj/BigBubbleMoveLimitter.h"
+        },
+		{
+          "Name" : "BigBubbleGoalArea",
+          "Function" : "createExtActor<BigBubbleGoalArea>",
+          "Include" : "AreaObj/BigBubbleGoalArea.h"
+        },
+		{
+          "Name" : "BigBubbleCameraArea",
+          "Function" : "createExtActor<BigBubbleCameraArea>",
+          "Include" : "AreaObj/BigBubbleCameraArea.h"
+        },
+		{
+          "Name" : "BigBubbleSwitchArea",
+          "Function" : "createExtActor<BigBubbleSwitchArea>",
+          "Include" : "AreaObj/BigBubbleCameraArea.h"
+        }
+      ],
+      "AreaObjMgr" : [
+        {
+          "Name" : "BigBubbleGoalArea",
+          "MaxCount" : "8",
+          "Function" : "AreaObjContainer::createManager<AreaObjMgr>"
+        }
+      ],
+      "SceneObjHolder": [
+        {
+          "Name": "SCENE_OBJ_BIGBUBBLE_HOLDER",
+          "Function": "MR::doMakeBigBubbleHolder",
+          "Include": "BigBubble_SceneObj.h"
+        }
+      ]
+    }
+  ]
+}
